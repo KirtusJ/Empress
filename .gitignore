@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pending
+/work/
+/raw/
+/runtime/target/
+.pytest_cache/
