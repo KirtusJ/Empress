@@ -1,6 +1,6 @@
 # Empress artwork
 
-Charlotte is an emperor penguin, like Emperor Lang, and looks different: a smooth back where his has two cuts, a paler patch beside the head with a rose-coloured edge, and a lilac stripe on the bill. The stripe is [pink, orange or lilac](https://en.wikipedia.org/wiki/Emperor_penguin) in her kind.
+Charlotte is an emperor penguin, like Emperor Lang, and of a finer build: a smaller, rounder head on a slender neck, and a smooth back where his has two cuts. The ring around her eye is drawn out a little to the back. The patch beside her head is narrow and pale with a rose-coloured edge, and the stripe on the bill is lilac. The stripe is [pink, orange or lilac](https://en.wikipedia.org/wiki/Emperor_penguin) in her kind.
 
 ![Charlotte emblem](mascot.png)
 
@@ -11,7 +11,7 @@ Charlotte is an emperor penguin, like Emperor Lang, and looks different: a smoot
 | Wordmark on a light ground | [Light](light.png) | 1440 × 360 |
 | Wordmark on a dark ground | [Dark](dark.png) | 1440 × 360 |
 
-Keep the proportions and clear space. Use the icon when there is no room to read the name. Give a wordmark the accessible name “Empress”. Describe a standalone illustration by the bird it depicts.
+Keep the proportions and clear space. Where she stands beside the Emperor she is smaller than he is, about 78 to 100. Use the icon when there is no room to read the name. Give a wordmark the accessible name “Empress”. Describe a standalone illustration by the bird it depicts.
 
 | Colour | Value |
 |---|---|
@@ -32,7 +32,7 @@ sha256sum --check --strict SHA256SUMS
 
 ![Emperor Lang and Charlotte face to face, each with a crown](../assets/emperor-and-empress.png)
 
-This picture belongs to stories about the two. The emblem goes without a crown, as his does. In small sizes nobody confused the two without it: three fresh readers named 99 of 99 rightly, down to 16 pixels ([how it was tried](https://github.com/KirtusJ/Emperor-Family/blob/main/acr/Questions.md)). They were language models and not people.
+This picture belongs to stories about the two. The emblem goes without a crown, as his does. Small, the two are told apart without it: three fresh readers named all 33 small emblems rightly, down to 16 pixels, though in some changed colours they were unsure ([how it was tried](https://github.com/KirtusJ/Emperor-Family/blob/main/acr/Questions.md)). They were language models and not people.
 
 ## Where the penguin stops
 
