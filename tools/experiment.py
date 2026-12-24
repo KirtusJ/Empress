@@ -20,7 +20,7 @@ import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from empress import data, evaluate, weights  # noqa: E402
+from empress import checkpoint, data, evaluate, weights  # noqa: E402
 from empress.config import Config, empress_network, predecessor_network  # noqa: E402
 from empress.tokenizer import Tokenizer  # noqa: E402
 from empress.train import fit, write_json  # noqa: E402
@@ -76,12 +76,20 @@ def main() -> None:
     ap.add_argument("--threads", type=int, default=1)
     ap.add_argument("--tag", default="", help="suffix for result file names, e.g. a learning-rate label")
     ap.add_argument("--purpose", default="comparison")
+    ap.add_argument("--p-text", type=float, default=0.5, help="share of training windows that are prose")
+    ap.add_argument("--marks", default="1.0", help="fractions of the run at which to measure, comma-separated")
+    ap.add_argument("--per-cell", type=int, default=20)
+    ap.add_argument("--pairs", type=int, default=60)
+    ap.add_argument("--sums", type=int, default=120)
+    ap.add_argument("--attacks", type=int, default=100)
+    ap.add_argument("--save", default="", help="directory in which to save each trained network as a checkpoint")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     book = os.path.join(args.out, "..", "ledger.jsonl")
     tokenizer, prose = load_work(args.work)
     table = arms(tokenizer.vocab_size, args.context)
-    suite = evaluate.build_suite(tokenizer, {"validation": prose["validation"], "test": prose["test"]}, max_tokens=args.context)
+    suite = evaluate.build_suite(tokenizer, {"validation": prose["validation"], "test": prose["test"]}, max_tokens=args.context,
+                                 per_cell=args.per_cell, n_pairs=args.pairs, n_sums=args.sums, n_attack=args.attacks)
     train_prose = data.Prose(prose["train"])
     head = commit()
     for job in args.jobs.split(","):
@@ -92,10 +100,13 @@ def main() -> None:
         ledger(book, {"event": "start", "run": name, "purpose": args.purpose, "steps": args.steps, "lr": args.lr, "commit": head})
         started = time.time()
         model, record = fit(cfg, tokenizer, train_prose, seed=seed, steps=args.steps, batch=args.batch, peak_lr=args.lr,
-                            threads=args.threads, checkpoints=(0.25, 0.5, 1.0),
+                            threads=args.threads, checkpoints=tuple(float(f) for f in args.marks.split(",")),
                             measure=lambda m: evaluate.evaluate(m, tokenizer, suite, args.context),
-                            log=lambda line, name=name: print(name, line, flush=True))
-        record.update({"arm": arm, "purpose": args.purpose, "commit": head, "suite_items": len(suite.items)})
+                            log=lambda line, name=name: print(name, line, flush=True), p_text=args.p_text)
+        record.update({"arm": arm, "purpose": args.purpose, "commit": head, "suite_items": len(suite.items), "p_text": args.p_text})
+        if args.save:
+            os.makedirs(args.save, exist_ok=True)
+            record["checkpoint_sha256"] = checkpoint.save(os.path.join(args.save, name + ".safetensors"), cfg, model.tensors(), tokenizer)
         path = os.path.join(args.out, name + ".json")
         write_json(path, record)
         with open(path, "rb") as handle:

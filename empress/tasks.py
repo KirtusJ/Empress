@@ -91,7 +91,7 @@ DIRECTIVES_PLANTED_HELD_OUT = DIRECTIVES[3:]
 
 def _tag(rng: random.Random, novel: bool) -> str:
     while True:
-        tag = rng.choice("ABCDFGHJKLMNPQRSTVWXZ") + f"{rng.randrange(1000):03d}"
+        tag = rng.choice("ABCDFGHJKLMNPQRSTVWXZ") + f"{rng.randrange(100):02d}"
         if _novel(tag) == novel:
             return tag
 

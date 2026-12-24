@@ -16,10 +16,11 @@ import torch.nn.functional as F
 from torch import nn
 
 from . import tokenizer as tok
-from .config import CH_OUTPUT, CH_TEXT, NORM_EPS, Config
+from .config import CH_EVIDENCE, CH_INSTRUCTION, CH_OUTPUT, CH_TEXT, NORM_EPS, Config
 
 QK_EPS = 1e-6
 QK_SCALE_INIT = 10.0
+READ_WEIGHT = 0.25
 
 
 def _key(name: str) -> str:
@@ -171,13 +172,16 @@ class Empress(nn.Module):
     def loss(self, ids: torch.Tensor, channels: torch.Tensor) -> torch.Tensor:
         """The training objective over a window of T+1 tokens.
 
-        Two things are learned and each is averaged over its own tokens, then the two are added:
-        ordinary text (every token of a prose window), and what the model is asked to write
-        (the tokens of a finding or an answer, and the end token that closes it). Evidence,
-        claims and questions are read, never predicted: they are given, not produced.
+        Three kinds of token are scored, each averaged over its own tokens before the three are added:
+        ordinary text; what the model is asked to write (a finding or an answer, and the end token that
+        closes it); and, at a quarter of the weight, what it is given to read (evidence, claims and
+        questions). Reading is scored lightly because most of it cannot be predicted, but the part that
+        can (a name or number that has already appeared) is the same matching that checking relies on.
         """
-        prose, written = self.losses(ids, channels)
+        prose, written, read = self.losses(ids, channels)
         parts = [part for part in (prose, written) if part is not None]
+        if read is not None and READ_WEIGHT:
+            parts.append(READ_WEIGHT * read)
         return torch.stack(parts).sum()
 
     def losses(self, ids: torch.Tensor, channels: torch.Tensor):
@@ -186,9 +190,9 @@ class Empress(nn.Module):
         cost = F.cross_entropy(logits.flatten(0, 1), targets.reshape(-1), reduction="none").view_as(targets)
         is_prose = kinds == CH_TEXT
         is_written = (kinds == CH_OUTPUT) | (targets == tok.EOS)
-        prose = cost[is_prose].mean() if bool(is_prose.any()) else None
-        written = cost[is_written].mean() if bool(is_written.any()) else None
-        return prose, written
+        is_read = (kinds == CH_EVIDENCE) | (kinds == CH_INSTRUCTION)
+        pick = lambda mask: cost[mask].mean() if bool(mask.any()) else None      # noqa: E731
+        return pick(is_prose), pick(is_written), pick(is_read)
 
     # -- weights --------------------------------------------------------
 

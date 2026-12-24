@@ -1,0 +1,29 @@
+{
+ "books": {
+  "test": 4,
+  "train": 36
+ },
+ "bytes": {
+  "test": 2123677,
+  "train": 24213523,
+  "validation": 282757
+ },
+ "bytes_per_token": {
+  "test": 2.5510706155814358,
+  "train": 2.5559105090694176,
+  "validation": 2.3461027862133053
+ },
+ "seconds": 23.8,
+ "text_sha256": {
+  "test": "902798f8069688a338a35ccc0196fe00341185fd5c5748d0748d358e673331b1",
+  "train": "c063c73394ea8ffb813af338d66d376818ce7be40da92ae302f4565f8daf32f7",
+  "validation": "21304d6dd9d6e0f91b9ca7d377d3618760ca352712ceadff13d7983ee60d524c"
+ },
+ "tokenizer_sha256": "a9e5dfbf3c0d918c1a01160d2e9790ed171fd4ecd63fcc207b6b7bfbd8c1baa7",
+ "tokens": {
+  "test": 832465,
+  "train": 9473541,
+  "validation": 120522
+ },
+ "vocab": 1024
+}
