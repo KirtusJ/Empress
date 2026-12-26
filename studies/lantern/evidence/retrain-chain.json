@@ -1,0 +1,267 @@
+{
+  "scope": "One local CPU rebuild of three supplemental stages. No official comparison. Elapsed training times vary.",
+  "pin": "9dc07e8a0ba90021bd1cfc9c83fbdc265dbefc4a",
+  "python": "3.12.16",
+  "torch": "2.9.1+cpu",
+  "source_scripts": {
+    "lesson.py": "5f0dd2418e58a83837c20b3e97f4c129a12d34a39f790011c90d8c3175d0db83",
+    "studio.py": "acb5bfbdc17586302d63c84aa420f22a29ae22be9f0365a066e25afb5c166eda",
+    "fieldstudy.py": "83ec06dfa74258a127ace50c49009b2ae682a36c2c7c5813edb99f571de63e86",
+    "fieldgrid.py": "21e75e4aa177a35ceb252b8e2fd9805299ee8967b67b82ddb0f78ed5d3924dd8"
+  },
+  "training_commands": [
+    "python -B -u lesson.py train",
+    "python -B -u lesson.py invite",
+    "python -B -u studio.py",
+    "python -B -u fieldstudy.py",
+    "python -B -u fieldgrid.py"
+  ],
+  "artifacts": {
+    "apprentice.empress": {
+      "original_sha256": "575ee69238f3169dbddd623c81cc7efc50f3c41aaba8335caa4ad74833b336ce",
+      "regenerated_sha256": "575ee69238f3169dbddd623c81cc7efc50f3c41aaba8335caa4ad74833b336ce",
+      "same_bytes": true
+    },
+    "reader.empress": {
+      "original_sha256": "8f8bf2bc7c922209a5711828293387cbe80f10cb99f7bd1be5bae99e4de2341c",
+      "regenerated_sha256": "8f8bf2bc7c922209a5711828293387cbe80f10cb99f7bd1be5bae99e4de2341c",
+      "same_bytes": true
+    },
+    "fieldstudy.empress": {
+      "original_sha256": "48580824252c0bb9c58f713b724c767c5b7e7188ec46f6ec1f8ccfec75db55c2",
+      "regenerated_sha256": "48580824252c0bb9c58f713b724c767c5b7e7188ec46f6ec1f8ccfec75db55c2",
+      "same_bytes": true
+    },
+    "lessons.json": {
+      "original_sha256": "de3654bc92382427aa8e3f7cd63c61c850ff82dfc2f770bc7aa2c15627c18ed1",
+      "regenerated_sha256": "de3654bc92382427aa8e3f7cd63c61c850ff82dfc2f770bc7aa2c15627c18ed1",
+      "same_bytes": true
+    },
+    "before.json": {
+      "original_sha256": "a4a6973e9413d8e41ac4386b33c6bd83a71816bf231aa1612f1c945ddf00c929",
+      "regenerated_sha256": "a4a6973e9413d8e41ac4386b33c6bd83a71816bf231aa1612f1c945ddf00c929",
+      "same_bytes": true
+    },
+    "after.json": {
+      "original_sha256": "d7695b7ae010935c36eb716a84d8f5d00d8f63ccff5147c420237d1bfd55eb7a",
+      "regenerated_sha256": "d7695b7ae010935c36eb716a84d8f5d00d8f63ccff5147c420237d1bfd55eb7a",
+      "same_bytes": true
+    },
+    "invitation.json": {
+      "original_sha256": "ccdeecea3ba492baab5968c0c2c6b86392525400240dd012126ee2e1c1d44c1e",
+      "regenerated_sha256": "ccdeecea3ba492baab5968c0c2c6b86392525400240dd012126ee2e1c1d44c1e",
+      "same_bytes": true
+    },
+    "pairs.json": {
+      "original_sha256": "f80eeb8c0eb507a955364acaf528af83346ca61028f19600b6032c4f9e78a1e9",
+      "regenerated_sha256": "f80eeb8c0eb507a955364acaf528af83346ca61028f19600b6032c4f9e78a1e9",
+      "same_bytes": true
+    },
+    "recheck.json": {
+      "original_sha256": "1a3b9686627cc87cb5a67819ff95ab4c2800ba7780eae650751a0670eb5918e9",
+      "regenerated_sha256": "1a3b9686627cc87cb5a67819ff95ab4c2800ba7780eae650751a0670eb5918e9",
+      "same_bytes": true
+    },
+    "fieldstudy-design.json": {
+      "original_sha256": "347226271a38e5f2fcc03cbef131288140acc026a65687de6f9a44aeb078fa56",
+      "regenerated_sha256": "347226271a38e5f2fcc03cbef131288140acc026a65687de6f9a44aeb078fa56",
+      "same_bytes": true
+    },
+    "fieldstudy-before.json": {
+      "original_sha256": "deb0f1a54035c55656ee74d388b3607a86649cc291cf9897c723efbd0dd7b695",
+      "regenerated_sha256": "deb0f1a54035c55656ee74d388b3607a86649cc291cf9897c723efbd0dd7b695",
+      "same_bytes": true
+    },
+    "fieldstudy-after.json": {
+      "original_sha256": "02d1af4e868901672a808bb66ac328f94babae730ce160ae09ca38e5342300be",
+      "regenerated_sha256": "02d1af4e868901672a808bb66ac328f94babae730ce160ae09ca38e5342300be",
+      "same_bytes": true
+    },
+    "fieldstudy-grid.json": {
+      "original_sha256": "1483b50040ee334117b625f9ffe3025be3bab42f0a3b44aef58f10ed380711a0",
+      "regenerated_sha256": "1483b50040ee334117b625f9ffe3025be3bab42f0a3b44aef58f10ed380711a0",
+      "same_bytes": true
+    }
+  },
+  "logs": {
+    "train.log": {
+      "same_bytes": false,
+      "same_except_elapsed_seconds": true
+    },
+    "studio.log": {
+      "same_bytes": false,
+      "same_except_elapsed_seconds": true
+    },
+    "fieldstudy.log": {
+      "same_bytes": false,
+      "same_except_elapsed_seconds": true
+    },
+    "fieldgrid.log": {
+      "same_bytes": true,
+      "same_except_elapsed_seconds": true
+    }
+  },
+  "invitation": {
+    "Suggest a subject.": {
+      "text": "red stag",
+      "ids": [
+        481,
+        464,
+        97,
+        103,
+        258
+      ]
+    },
+    "Suggest a setting.": {
+      "text": "mountain pass",
+      "ids": [
+        109,
+        497,
+        116,
+        447,
+        332,
+        289,
+        115,
+        258
+      ]
+    },
+    "Suggest a light.": {
+      "text": "fireflies",
+      "ids": [
+        102,
+        105,
+        449,
+        473,
+        105,
+        323,
+        258
+      ]
+    }
+  },
+  "metrics": {
+    "before.json": {
+      "all": [
+        0,
+        234
+      ],
+      "unique": [
+        0,
+        149
+      ],
+      "SUPPORTED": [
+        0,
+        81
+      ],
+      "REFUTED": [
+        0,
+        88
+      ],
+      "UNRESOLVED": [
+        0,
+        65
+      ],
+      "ends_with_eos": [
+        0,
+        234
+      ]
+    },
+    "after.json": {
+      "all": [
+        100,
+        234
+      ],
+      "unique": [
+        75,
+        149
+      ],
+      "SUPPORTED": [
+        1,
+        81
+      ],
+      "REFUTED": [
+        34,
+        88
+      ],
+      "UNRESOLVED": [
+        65,
+        65
+      ],
+      "ends_with_eos": [
+        234,
+        234
+      ]
+    },
+    "recheck.json": {
+      "all": [
+        116,
+        234
+      ],
+      "unique": [
+        73,
+        149
+      ],
+      "SUPPORTED": [
+        48,
+        81
+      ],
+      "REFUTED": [
+        3,
+        88
+      ],
+      "UNRESOLVED": [
+        65,
+        65
+      ],
+      "ends_with_eos": [
+        234,
+        234
+      ]
+    },
+    "fieldstudy-before.json": {
+      "all": [
+        28,
+        140
+      ],
+      "both_orders": [
+        0,
+        70
+      ],
+      "both_orders_both_contexts": [
+        0,
+        35
+      ]
+    },
+    "fieldstudy-after.json": {
+      "all": [
+        82,
+        140
+      ],
+      "both_orders": [
+        32,
+        70
+      ],
+      "both_orders_both_contexts": [
+        13,
+        35
+      ]
+    },
+    "fieldstudy-grid.json": {
+      "all": [
+        412,
+        810
+      ],
+      "studio": [
+        82,
+        140
+      ],
+      "additional": [
+        330,
+        670
+      ],
+      "wrong-line-has-claim-digit": [
+        32,
+        120
+      ]
+    }
+  }
+}

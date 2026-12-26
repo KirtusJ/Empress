@@ -1,0 +1,4294 @@
+{
+  "exact": 116,
+  "total": 234,
+  "heldout": [
+    {
+      "evidence": [
+        "source is Met",
+        "artist is Homer"
+      ],
+      "claim": "source is Met",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Homer",
+        "source is Met"
+      ],
+      "claim": "source is Met",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is Met",
+        "artist is Homer"
+      ],
+      "claim": "source is MFA",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Homer",
+        "source is Met"
+      ],
+      "claim": "source is MFA",
+      "expected": "REFUTED E2",
+      "correct": true,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is Met",
+        "artist is Homer"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Homer",
+        "source is Met"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "REFUTED E2",
+      "correct": true,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is MFA",
+        "artist is Hasui"
+      ],
+      "claim": "source is Met",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Hasui",
+        "source is MFA"
+      ],
+      "claim": "source is Met",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is MFA",
+        "artist is Hasui"
+      ],
+      "claim": "source is MFA",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Hasui",
+        "source is MFA"
+      ],
+      "claim": "source is MFA",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is MFA",
+        "artist is Hasui"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Hasui",
+        "source is MFA"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "REFUTED E2",
+      "correct": true,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is Smithsonian",
+        "artist is Whistler"
+      ],
+      "claim": "source is Met",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Whistler",
+        "source is Smithsonian"
+      ],
+      "claim": "source is Met",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is Smithsonian",
+        "artist is Whistler"
+      ],
+      "claim": "source is MFA",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Whistler",
+        "source is Smithsonian"
+      ],
+      "claim": "source is MFA",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "source is Smithsonian",
+        "artist is Whistler"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "artist is Whistler",
+        "source is Smithsonian"
+      ],
+      "claim": "source is Smithsonian",
+      "expected": "SUPPORTED E2",
+      "correct": false,
+      "reply": {
+        "text": "REFUTED E2",
+        "ids": [
+          300,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "wind is west",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "wind is west",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "tide is high",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "tide is high",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "tide is high",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "wind is west",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is blue"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "tide is high",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dusk"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "wind is south",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "tide is high",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "tide is rising",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "wind is south",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is white",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "tide is low",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is night"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is blue"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is black"
+      ],
+      "claim": "wind is south",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "canvas is blue",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is white"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "canvas is blue",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dusk"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is night"
+      ],
+      "claim": "time is night",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is black",
+        "time is dawn"
+      ],
+      "claim": "canvas is white",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is blue"
+      ],
+      "claim": "time is dawn",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is dusk",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "light is pearl",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dusk"
+      ],
+      "claim": "time is night",
+      "expected": "REFUTED E2",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is black"
+      ],
+      "claim": "canvas is black",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is white",
+        "time is dawn"
+      ],
+      "claim": "canvas is black",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "light is gold",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is night",
+        "canvas is white"
+      ],
+      "claim": "time is dusk",
+      "expected": "REFUTED E1",
+      "correct": false,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dusk",
+        "canvas is black"
+      ],
+      "claim": "light is red",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "canvas is blue",
+        "time is dawn"
+      ],
+      "claim": "time is dawn",
+      "expected": "SUPPORTED E2",
+      "correct": true,
+      "reply": {
+        "text": "SUPPORTED E2",
+        "ids": [
+          309,
+          280,
+          50,
+          258
+        ]
+      }
+    },
+    {
+      "evidence": [
+        "time is dawn",
+        "canvas is white"
+      ],
+      "claim": "wind is north",
+      "expected": "UNRESOLVED",
+      "correct": true,
+      "reply": {
+        "text": "UNRESOLVED",
+        "ids": [
+          317,
+          258
+        ]
+      }
+    }
+  ],
+  "rehearsed": {
+    "How do we ground a claim?": {
+      "text": "Read the museum record. Cite the matching line.",
+      "ids": [
+        499,
+        422,
+        438,
+        349,
+        101,
+        367,
+        485,
+        99,
+        342,
+        100,
+        46,
+        466,
+        105,
+        340,
+        422,
+        438,
+        436,
+        99,
+        104,
+        345,
+        467,
+        278,
+        101,
+        46,
+        258
+      ]
+    },
+    "What if evidence is missing?": {
+      "text": "Leave the claim unresolved.",
+      "ids": [
+        76,
+        440,
+        482,
+        422,
+        455,
+        32,
+        117,
+        110,
+        449,
+        319,
+        108,
+        118,
+        335,
+        46,
+        258
+      ]
+    },
+    "How do we review?": {
+      "text": "State the claim. Try to break it. Check the result.",
+      "ids": [
+        83,
+        116,
+        377,
+        422,
+        455,
+        46,
+        32,
+        84,
+        114,
+        121,
+        465,
+        456,
+        114,
+        440,
+        107,
+        494,
+        46,
+        466,
+        462,
+        422,
+        486,
+        117,
+        475,
+        46,
+        258
+      ]
+    },
+    "How do we separate roles?": {
+      "text": "Ask another reader to challenge the painter.",
+      "ids": [
+        65,
+        115,
+        107,
+        469,
+        478,
+        398,
+        297,
+        440,
+        286,
+        114,
+        465,
+        427,
+        474,
+        108,
+        101,
+        423,
+        101,
+        422,
+        332,
+        447,
+        443,
+        46,
+        258
+      ]
+    },
+    "What is the strongest case?": {
+      "text": "Use the best supporting evidence.",
+      "ids": [
+        85,
+        115,
+        101,
+        422,
+        456,
+        324,
+        426,
+        479,
+        342,
+        425,
+        496,
+        46,
+        258
+      ]
+    },
+    "Is interpretation a fact?": {
+      "text": "Label it as interpretation.",
+      "ids": [
+        76,
+        97,
+        98,
+        460,
+        494,
+        32,
+        289,
+        501,
+        46,
+        258
+      ]
+    },
+    "What did Homer reserve?": {
+      "text": "White paper.",
+      "ids": [
+        87,
+        355,
+        332,
+        97,
+        112,
+        398,
+        46,
+        258
+      ]
+    },
+    "Where was Snow at Itsukushima checked?": {
+      "text": "MFA.",
+      "ids": [
+        77,
+        395,
+        46,
+        258
+      ]
+    },
+    "How do we check the export?": {
+      "text": "Read the pixel dimensions.",
+      "ids": [
+        499,
+        422,
+        332,
+        105,
+        120,
+        460,
+        487,
+        288,
+        476,
+        105,
+        442,
+        115,
+        46,
+        258
+      ]
+    },
+    "What if a test fails?": {
+      "text": "Keep the failure and narrow the claim.",
+      "ids": [
+        75,
+        101,
+        472,
+        422,
+        491,
+        117,
+        449,
+        469,
+        100,
+        301,
+        310,
+        114,
+        437,
+        422,
+        455,
+        46,
+        258
+      ]
+    }
+  }
+}

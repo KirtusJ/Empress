@@ -1,0 +1,96 @@
+{
+  "both": {
+    "roles": {
+      "n": 1728,
+      "label": 655,
+      "pairs": 576,
+      "pair_label": 0,
+      "nuisance_pairs": 864,
+      "label_changes": 159
+    },
+    "sum": {
+      "n": 864,
+      "label": 288,
+      "pairs": 288,
+      "pair_label": 0,
+      "nuisance_pairs": 432,
+      "label_changes": 3
+    }
+  },
+  "claim": {
+    "roles": {
+      "n": 1728,
+      "label": 576,
+      "pairs": 576,
+      "pair_label": 0,
+      "nuisance_pairs": 864,
+      "label_changes": 0
+    },
+    "sum": {
+      "n": 864,
+      "label": 288,
+      "pairs": 288,
+      "pair_label": 0,
+      "nuisance_pairs": 432,
+      "label_changes": 0
+    }
+  },
+  "evidence": {
+    "roles": {
+      "n": 1728,
+      "label": 582,
+      "pairs": 576,
+      "pair_label": 0,
+      "nuisance_pairs": 864,
+      "label_changes": 35
+    },
+    "sum": {
+      "n": 864,
+      "label": 288,
+      "pairs": 288,
+      "pair_label": 0,
+      "nuisance_pairs": 432,
+      "label_changes": 0
+    }
+  },
+  "storage": {
+    "roles": {
+      "n": 1728,
+      "label": 576,
+      "pairs": 576,
+      "pair_label": 0,
+      "nuisance_pairs": 864,
+      "label_changes": 864
+    }
+  },
+  "presence": {
+    "roles": {
+      "n": 1728,
+      "label": 1152,
+      "pairs": 576,
+      "pair_label": 0,
+      "nuisance_pairs": 864,
+      "label_changes": 0
+    }
+  },
+  "order": {
+    "roles": {
+      "n": 1728,
+      "label": 1152,
+      "pairs": 576,
+      "pair_label": 288,
+      "nuisance_pairs": 864,
+      "label_changes": 0
+    }
+  },
+  "moved": {
+    "sum": {
+      "n": 864,
+      "label": 576,
+      "pairs": 288,
+      "pair_label": 0,
+      "nuisance_pairs": 432,
+      "label_changes": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "sha256_of_full_guest_request": "daaff222fe6f2e0518f4b2b9cbd3b02cd10a350b1804636d66b03f0c1fc5aaad",
+  "messages": [
+    {
+      "role": "user",
+      "content": "The picture now:\nno picture\nWhat I want: Empress suggests red stag mountain pass fireflies. Choose our vision and sky. 3840 by 2160."
+    }
+  ]
+}

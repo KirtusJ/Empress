@@ -1,0 +1,11996 @@
+{
+  "checkpoint": "48580824252c0bb9c58f713b724c767c5b7e7188ec46f6ec1f8ccfec75db55c2",
+  "scope": "Synthetic contrasts. Includes all 140 project prompts.",
+  "columns": [
+    "E1",
+    "E2",
+    "claim",
+    "gold",
+    "in_studio",
+    "text",
+    "ids",
+    "exact"
+  ],
+  "scores": {
+    "REFUTED E1": [
+      84,
+      180
+    ],
+    "REFUTED E2": [
+      84,
+      180
+    ],
+    "SUPPORTED E1": [
+      68,
+      90
+    ],
+    "SUPPORTED E2": [
+      68,
+      90
+    ],
+    "UNRESOLVED": [
+      108,
+      270
+    ],
+    "additional": [
+      330,
+      670
+    ],
+    "all": [
+      412,
+      810
+    ],
+    "different-digits": [
+      264,
+      540
+    ],
+    "same-digit": [
+      148,
+      270
+    ],
+    "studio": [
+      82,
+      140
+    ],
+    "wrong-line-has-claim-digit": [
+      32,
+      120
+    ]
+  },
+  "rows": [
+    [
+      "A3",
+      "B3",
+      "A3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "A4",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "A5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B3",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B4",
+      "A3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B4",
+      "A4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B4",
+      "A5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B4",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B5",
+      "A3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B5",
+      "A4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B5",
+      "A5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A3",
+      "B5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B5",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A3",
+      "B5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B3",
+      "A3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B3",
+      "A4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B3",
+      "A5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B3",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B4",
+      "A3",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B4",
+      "A4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B4",
+      "A5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B4",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B5",
+      "A3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B5",
+      "A4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B5",
+      "A5",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A4",
+      "B5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B5",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A4",
+      "B5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B3",
+      "A3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B3",
+      "A4",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B3",
+      "A5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B3",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B4",
+      "A3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B4",
+      "A4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B4",
+      "A5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B4",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B5",
+      "A3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B5",
+      "A4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B5",
+      "A5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "A5",
+      "B5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B5",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "A5",
+      "B5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A3",
+      "A3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "A4",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "A5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "B3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "B4",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "B5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A3",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A4",
+      "A3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A4",
+      "A4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A4",
+      "A5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A4",
+      "B3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A4",
+      "B4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A4",
+      "B5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A4",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A5",
+      "A3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A5",
+      "A4",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A5",
+      "A5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A5",
+      "B3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A5",
+      "B4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A5",
+      "B5",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "A5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A5",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "A5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A3",
+      "A3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A3",
+      "A4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A3",
+      "A5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A3",
+      "B3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A3",
+      "B4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A3",
+      "B5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A3",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A4",
+      "A3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A4",
+      "A4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A4",
+      "A5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A4",
+      "B3",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A4",
+      "B4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A4",
+      "B5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A4",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A5",
+      "A3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A5",
+      "A4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A5",
+      "A5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A5",
+      "B3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A5",
+      "B4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "A5",
+      "B5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A5",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "A5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A3",
+      "A3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A3",
+      "A4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A3",
+      "A5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A3",
+      "B3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A3",
+      "B4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A3",
+      "B5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A3",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A3",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A3",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A4",
+      "A3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A4",
+      "A4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A4",
+      "A5",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A4",
+      "B3",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A4",
+      "B4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A4",
+      "B5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A4",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A4",
+      "D4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A4",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A5",
+      "A3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A5",
+      "A4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A5",
+      "A5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A5",
+      "B3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A5",
+      "B4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A5",
+      "B5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "A5",
+      "D3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A5",
+      "D4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "A5",
+      "D5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D3",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D3",
+      "B3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D3",
+      "B4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D3",
+      "B5",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D3",
+      "D3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D3",
+      "D4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D3",
+      "D5",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D4",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D4",
+      "B3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D4",
+      "B4",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D4",
+      "B5",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D4",
+      "D3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D4",
+      "D4",
+      "SUPPORTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D4",
+      "D5",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D5",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D5",
+      "B3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D5",
+      "B4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D5",
+      "B5",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D5",
+      "D3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B3",
+      "D5",
+      "D4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B3",
+      "D5",
+      "D5",
+      "SUPPORTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D3",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D3",
+      "B3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D3",
+      "B4",
+      "SUPPORTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D3",
+      "B5",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D3",
+      "D3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D3",
+      "D4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D3",
+      "D5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "B3",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D4",
+      "B4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D4",
+      "B5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D4",
+      "D3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "D4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D4",
+      "D5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D5",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D5",
+      "B3",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D5",
+      "B4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D5",
+      "B5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D5",
+      "D3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B4",
+      "D5",
+      "D4",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B4",
+      "D5",
+      "D5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "B3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D3",
+      "B4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D3",
+      "B5",
+      "SUPPORTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D3",
+      "D3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "D4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D3",
+      "D5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "B3",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D4",
+      "B4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D4",
+      "B5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D4",
+      "D3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "D4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D4",
+      "D5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D5",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D5",
+      "B3",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D5",
+      "B4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D5",
+      "B5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D5",
+      "D3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "B5",
+      "D5",
+      "D4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "B5",
+      "D5",
+      "D5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B3",
+      "D3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B3",
+      "D4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B3",
+      "D5",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B4",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B4",
+      "D3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B4",
+      "D4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B4",
+      "D5",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B5",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D3",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B5",
+      "D3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B5",
+      "D4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D3",
+      "B5",
+      "D5",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B3",
+      "D3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B3",
+      "D4",
+      "SUPPORTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B3",
+      "D5",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B4",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B4",
+      "D3",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B4",
+      "D4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B4",
+      "D5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B5",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D4",
+      "B5",
+      "D3",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B5",
+      "D4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D4",
+      "B5",
+      "D5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B3",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "A4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "B3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "B4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "B5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B3",
+      "D3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B3",
+      "D4",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B3",
+      "D5",
+      "SUPPORTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B4",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B4",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B4",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B4",
+      "B3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B4",
+      "B4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B4",
+      "B5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B4",
+      "D3",
+      "REFUTED E1",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B4",
+      "D4",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B4",
+      "D5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B5",
+      "A3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B5",
+      "A4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B5",
+      "A5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B5",
+      "B3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B5",
+      "B4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B5",
+      "B5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "D5",
+      "B5",
+      "D3",
+      "REFUTED E1",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B5",
+      "D4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "D5",
+      "B5",
+      "D5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G3",
+      "F3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G3",
+      "F4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G3",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G3",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "F3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "F4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "F3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "F4",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "G5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "I4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "G5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G3",
+      "F3",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G3",
+      "F4",
+      "SUPPORTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G3",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G3",
+      "I4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G4",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G4",
+      "F4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G4",
+      "F5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G4",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G5",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G5",
+      "F4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G5",
+      "F5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "G5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G5",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "G5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G3",
+      "F3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G3",
+      "F4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G3",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G3",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G4",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G4",
+      "F4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G4",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G4",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G5",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G5",
+      "F4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G5",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "G5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G5",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "G5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F3",
+      "G3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "G5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F4",
+      "G3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "G5",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "I4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "F5",
+      "G3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "G5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "F5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F3",
+      "G3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F3",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F3",
+      "G5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F3",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F4",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F4",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F4",
+      "G5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F4",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F5",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F5",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F5",
+      "G5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "F5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F5",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "F5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F3",
+      "G3",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F3",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F3",
+      "G5",
+      "SUPPORTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F3",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F3",
+      "I4",
+      "UNRESOLVED",
+      true,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F3",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F4",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F4",
+      "G4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F4",
+      "G5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F4",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F4",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F4",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F5",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F5",
+      "G4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "F5",
+      "G5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F5",
+      "I3",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F5",
+      "I4",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "F5",
+      "I5",
+      "UNRESOLVED",
+      false,
+      "UNRESOLVED",
+      [
+        317,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "F3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "F4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I3",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I4",
+      "F3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I4",
+      "F4",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I4",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I4",
+      "G4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "F3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I5",
+      "F4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I5",
+      "F5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F3",
+      "I5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F3",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I3",
+      "F3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I3",
+      "F4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I3",
+      "F5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I3",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I4",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I4",
+      "F4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I4",
+      "F5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I4",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "F3",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I5",
+      "F4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I5",
+      "F5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "G4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F4",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F4",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I3",
+      "F3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I3",
+      "F4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I3",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I3",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I4",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I4",
+      "F4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I4",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I4",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "F3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I5",
+      "F4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "F5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "F5",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "F5",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F3",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F3",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F3",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F4",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F4",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F4",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F4",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F5",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "F5",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F5",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "F5",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F3",
+      "G4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F3",
+      "I3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F3",
+      "I4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F3",
+      "I5",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F4",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F4",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F4",
+      "I4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F4",
+      "I5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F5",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "F5",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F5",
+      "I4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "F5",
+      "I5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "F3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F3",
+      "F4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F3",
+      "F5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F3",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "I3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "I4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F3",
+      "I5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F4",
+      "F3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F4",
+      "F4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F4",
+      "F5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F4",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F4",
+      "G4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F4",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F4",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F4",
+      "I4",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F4",
+      "I5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F5",
+      "F3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F5",
+      "F4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F5",
+      "F5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F5",
+      "G3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F5",
+      "G4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F5",
+      "G5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F5",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "F5",
+      "I4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "F5",
+      "I5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I3",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I3",
+      "G3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "G5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I4",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I4",
+      "G3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I4",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I4",
+      "G5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "F4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "G3",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I5",
+      "G4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I5",
+      "G5",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G3",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G3",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I3",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I3",
+      "G3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I3",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I3",
+      "G5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I4",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I4",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I4",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I4",
+      "G5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I5",
+      "G4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I5",
+      "G5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G4",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G4",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I3",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I3",
+      "G3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I3",
+      "G4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I3",
+      "G5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I3",
+      "I3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I3",
+      "I4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I3",
+      "I5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I4",
+      "F4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I4",
+      "G3",
+      "REFUTED E1",
+      true,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I4",
+      "G4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I4",
+      "G5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I4",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I4",
+      "I4",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I4",
+      "I5",
+      "REFUTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "G3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I5",
+      "G4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "G5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I5",
+      "I3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "G5",
+      "I5",
+      "I4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "G5",
+      "I5",
+      "I5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G3",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G3",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G4",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G4",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G4",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G4",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G5",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I3",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G5",
+      "I3",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G5",
+      "I4",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I3",
+      "G5",
+      "I5",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G3",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G3",
+      "I3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G3",
+      "I4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G3",
+      "I5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G4",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G4",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G4",
+      "I4",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G4",
+      "I5",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G5",
+      "F4",
+      "UNRESOLVED",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I4",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G5",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G5",
+      "I4",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I4",
+      "G5",
+      "I5",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "F4",
+      "UNRESOLVED",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "G3",
+      "SUPPORTED E2",
+      true,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G3",
+      "G4",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G3",
+      "G5",
+      "REFUTED E2",
+      true,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G3",
+      "I3",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "I4",
+      "REFUTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G3",
+      "I5",
+      "SUPPORTED E1",
+      true,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G4",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G4",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G4",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G4",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G4",
+      "G4",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G4",
+      "G5",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G4",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G4",
+      "I4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G4",
+      "I5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G5",
+      "F3",
+      "UNRESOLVED",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G5",
+      "F4",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G5",
+      "F5",
+      "UNRESOLVED",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G5",
+      "G3",
+      "REFUTED E2",
+      false,
+      "REFUTED E2",
+      [
+        300,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G5",
+      "G4",
+      "REFUTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G5",
+      "G5",
+      "SUPPORTED E2",
+      false,
+      "SUPPORTED E2",
+      [
+        309,
+        280,
+        50,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G5",
+      "I3",
+      "REFUTED E1",
+      false,
+      "REFUTED E1",
+      [
+        300,
+        280,
+        49,
+        258
+      ],
+      true
+    ],
+    [
+      "I5",
+      "G5",
+      "I4",
+      "REFUTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      false
+    ],
+    [
+      "I5",
+      "G5",
+      "I5",
+      "SUPPORTED E1",
+      false,
+      "SUPPORTED E1",
+      [
+        309,
+        280,
+        49,
+        258
+      ],
+      true
+    ]
+  ]
+}

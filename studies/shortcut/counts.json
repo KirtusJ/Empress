@@ -1,0 +1,356 @@
+{
+  "20": {
+    "combination": {
+      "lookup": {
+        "n": 60,
+        "both": 19,
+        "claim": 21,
+        "evidence": 18
+      },
+      "limit": {
+        "n": 60,
+        "both": 20,
+        "claim": 22,
+        "evidence": 20
+      },
+      "roles": {
+        "n": 60,
+        "both": 27,
+        "claim": 18,
+        "evidence": 27,
+        "storage": 25,
+        "order": 39,
+        "presence": 40,
+        "kept": [
+          9,
+          6,
+          14
+        ],
+        "unique": 60
+      },
+      "digest": {
+        "n": 60,
+        "both": 21,
+        "claim": 20,
+        "evidence": 21
+      },
+      "sum": {
+        "n": 60,
+        "both": 19,
+        "claim": 22,
+        "evidence": 26,
+        "moved": 24
+      }
+    },
+    "entities": {
+      "lookup": {
+        "n": 60,
+        "both": 21,
+        "claim": 17,
+        "evidence": 21
+      },
+      "limit": {
+        "n": 60,
+        "both": 20,
+        "claim": 22,
+        "evidence": 20
+      },
+      "roles": {
+        "n": 60,
+        "both": 21,
+        "claim": 19,
+        "evidence": 27,
+        "storage": 24,
+        "order": 37,
+        "presence": 40,
+        "kept": [
+          8,
+          3,
+          12
+        ],
+        "unique": 60
+      },
+      "digest": {
+        "n": 60,
+        "both": 20,
+        "claim": 19,
+        "evidence": 20
+      },
+      "sum": {
+        "n": 60,
+        "both": 19,
+        "claim": 16,
+        "evidence": 28,
+        "moved": 30
+      }
+    },
+    "phrasing": {
+      "lookup": {
+        "n": 60,
+        "both": 22,
+        "claim": 24,
+        "evidence": 20
+      },
+      "limit": {
+        "n": 60,
+        "both": 20,
+        "claim": 24,
+        "evidence": 18
+      },
+      "roles": {
+        "n": 60,
+        "both": 31,
+        "claim": 17,
+        "evidence": 27,
+        "storage": 27,
+        "order": 42,
+        "presence": 40,
+        "kept": [
+          7,
+          6,
+          14
+        ],
+        "unique": 60
+      },
+      "digest": {
+        "n": 60,
+        "both": 20,
+        "claim": 19,
+        "evidence": 21
+      },
+      "sum": {
+        "n": 60,
+        "both": 20,
+        "claim": 23,
+        "evidence": 29,
+        "moved": 22
+      }
+    },
+    "all": {
+      "n": 900,
+      "both": 320,
+      "claim": 303,
+      "evidence": 343
+    },
+    "pairs_novel_False": {
+      "pairs": 60,
+      "both": 0,
+      "claim": 0,
+      "evidence": 0,
+      "storage": 0,
+      "order": 39,
+      "presence": 0
+    },
+    "pairs_novel_True": {
+      "pairs": 60,
+      "both": 0,
+      "claim": 0,
+      "evidence": 0,
+      "storage": 0,
+      "order": 32,
+      "presence": 0
+    }
+  },
+  "40": {
+    "combination": {
+      "lookup": {
+        "n": 120,
+        "both": 41,
+        "claim": 30,
+        "evidence": 40
+      },
+      "limit": {
+        "n": 120,
+        "both": 38,
+        "claim": 39,
+        "evidence": 39
+      },
+      "roles": {
+        "n": 120,
+        "both": 47,
+        "claim": 45,
+        "evidence": 56,
+        "storage": 57,
+        "order": 79,
+        "presence": 80,
+        "kept": [
+          15,
+          10,
+          32
+        ],
+        "unique": 120
+      },
+      "digest": {
+        "n": 120,
+        "both": 40,
+        "claim": 33,
+        "evidence": 41
+      },
+      "sum": {
+        "n": 120,
+        "both": 46,
+        "claim": 41,
+        "evidence": 48,
+        "moved": 46
+      }
+    },
+    "entities": {
+      "lookup": {
+        "n": 120,
+        "both": 44,
+        "claim": 41,
+        "evidence": 40
+      },
+      "limit": {
+        "n": 120,
+        "both": 45,
+        "claim": 48,
+        "evidence": 41
+      },
+      "roles": {
+        "n": 120,
+        "both": 43,
+        "claim": 42,
+        "evidence": 53,
+        "storage": 59,
+        "order": 82,
+        "presence": 80,
+        "kept": [
+          9,
+          17,
+          28
+        ],
+        "unique": 120
+      },
+      "digest": {
+        "n": 120,
+        "both": 39,
+        "claim": 39,
+        "evidence": 43
+      },
+      "sum": {
+        "n": 120,
+        "both": 43,
+        "claim": 44,
+        "evidence": 60,
+        "moved": 52
+      }
+    },
+    "phrasing": {
+      "lookup": {
+        "n": 120,
+        "both": 41,
+        "claim": 34,
+        "evidence": 39
+      },
+      "limit": {
+        "n": 120,
+        "both": 40,
+        "claim": 40,
+        "evidence": 40
+      },
+      "roles": {
+        "n": 120,
+        "both": 53,
+        "claim": 36,
+        "evidence": 57,
+        "storage": 62,
+        "order": 92,
+        "presence": 80,
+        "kept": [
+          6,
+          10,
+          28
+        ],
+        "unique": 120
+      },
+      "digest": {
+        "n": 120,
+        "both": 40,
+        "claim": 39,
+        "evidence": 43
+      },
+      "sum": {
+        "n": 120,
+        "both": 40,
+        "claim": 43,
+        "evidence": 54,
+        "moved": 53
+      }
+    },
+    "all": {
+      "n": 1800,
+      "both": 640,
+      "claim": 594,
+      "evidence": 694
+    },
+    "pairs_novel_False": {
+      "pairs": 120,
+      "both": 0,
+      "claim": 0,
+      "evidence": 0,
+      "storage": 0,
+      "order": 87,
+      "presence": 0
+    },
+    "pairs_novel_True": {
+      "pairs": 120,
+      "both": 0,
+      "claim": 0,
+      "evidence": 0,
+      "storage": 0,
+      "order": 92,
+      "presence": 0
+    }
+  },
+  "replicate": {
+    "raw": {
+      "n": 6000,
+      "storage": 2903,
+      "order": 4266,
+      "presence": 4000,
+      "kept": [
+        577,
+        628,
+        1480
+      ],
+      "unique": 5988
+    },
+    "combination": {
+      "n": 6000,
+      "storage": 2883,
+      "order": 4071,
+      "presence": 4000,
+      "kept": [
+        618,
+        591,
+        1501
+      ],
+      "unique": 5851
+    },
+    "entities": {
+      "n": 6000,
+      "storage": 2864,
+      "order": 4023,
+      "presence": 4000,
+      "kept": [
+        632,
+        600,
+        1496
+      ],
+      "unique": 5737
+    },
+    "phrasing": {
+      "n": 6000,
+      "storage": 2927,
+      "order": 4705,
+      "presence": 4000,
+      "kept": [
+        578,
+        601,
+        1505
+      ],
+      "unique": 5869
+    }
+  }
+}

@@ -1,0 +1,8 @@
+*.empress binary
+*.npy binary
+*.json text eol=lf
+*.jsonl text eol=lf
+*.py text eol=lf
+*.log text eol=lf
+*.txt text eol=lf
+SHA256SUMS text eol=lf

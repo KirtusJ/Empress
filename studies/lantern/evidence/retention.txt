@@ -1,0 +1,6 @@
+apprentice text 100/234 rows 75/149 unique 10/10 rehearsed
+apprentice tokens 100/234 rows 75/149 unique 10/10 rehearsed
+reader text 116/234 rows 73/149 unique 10/10 rehearsed
+reader tokens 116/234 rows 73/149 unique 10/10 rehearsed
+fieldstudy text 61/234 rows 41/149 unique 0/10 rehearsed
+fieldstudy tokens 61/234 rows 41/149 unique 0/10 rehearsed

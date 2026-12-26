@@ -1,0 +1,4628 @@
+{
+  "file": "reader.empress",
+  "sha256": "8f8bf2bc7c922209a5711828293387cbe80f10cb99f7bd1be5bae99e4de2341c",
+  "scores": {
+    "all": [
+      28,
+      140
+    ],
+    "group=invitation": [
+      12,
+      60
+    ],
+    "group=museum": [
+      16,
+      80
+    ],
+    "hypothetical=False": [
+      14,
+      70
+    ],
+    "hypothetical=True": [
+      14,
+      70
+    ],
+    "expected=REFUTED E1": [
+      0,
+      28
+    ],
+    "expected=REFUTED E2": [
+      18,
+      28
+    ],
+    "expected=SUPPORTED E1": [
+      0,
+      28
+    ],
+    "expected=SUPPORTED E2": [
+      10,
+      28
+    ],
+    "expected=UNRESOLVED": [
+      0,
+      28
+    ],
+    "reversed=False": [
+      14,
+      70
+    ],
+    "reversed=True": [
+      14,
+      70
+    ],
+    "both_orders": [
+      0,
+      70
+    ],
+    "both_orders_both_contexts": [
+      0,
+      35
+    ]
+  },
+  "records": [
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B5"
+      ],
+      "query": "A4",
+      "readable": [
+        "artist = Homer",
+        "medium = watercolor"
+      ],
+      "claim": "artist = Homer",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B5",
+        "A4"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = watercolor",
+        "artist = Homer"
+      ],
+      "claim": "artist = Homer",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A5",
+        "B3"
+      ],
+      "query": "A4",
+      "readable": [
+        "artist = Whistler",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Homer",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A5"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = woodblock",
+        "artist = Whistler"
+      ],
+      "claim": "artist = Homer",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B5"
+      ],
+      "query": "A5",
+      "readable": [
+        "artist = Homer",
+        "medium = watercolor"
+      ],
+      "claim": "artist = Whistler",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B5",
+        "A4"
+      ],
+      "query": "A5",
+      "readable": [
+        "medium = watercolor",
+        "artist = Homer"
+      ],
+      "claim": "artist = Whistler",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A5",
+        "B3"
+      ],
+      "query": "A5",
+      "readable": [
+        "artist = Whistler",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Whistler",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A5"
+      ],
+      "query": "A5",
+      "readable": [
+        "medium = woodblock",
+        "artist = Whistler"
+      ],
+      "claim": "artist = Whistler",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B5"
+      ],
+      "query": "B5",
+      "readable": [
+        "artist = Homer",
+        "medium = watercolor"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B5",
+        "A4"
+      ],
+      "query": "B5",
+      "readable": [
+        "medium = watercolor",
+        "artist = Homer"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A5",
+        "B3"
+      ],
+      "query": "B5",
+      "readable": [
+        "artist = Whistler",
+        "medium = woodblock"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A5"
+      ],
+      "query": "B5",
+      "readable": [
+        "medium = woodblock",
+        "artist = Whistler"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B5"
+      ],
+      "query": "B3",
+      "readable": [
+        "artist = Homer",
+        "medium = watercolor"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B5",
+        "A4"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = watercolor",
+        "artist = Homer"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A5",
+        "B3"
+      ],
+      "query": "B3",
+      "readable": [
+        "artist = Whistler",
+        "medium = woodblock"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A5"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = woodblock",
+        "artist = Whistler"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B5"
+      ],
+      "query": "D4",
+      "readable": [
+        "artist = Homer",
+        "medium = watercolor"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B5",
+        "A4"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = watercolor",
+        "artist = Homer"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A5",
+        "B3"
+      ],
+      "query": "D4",
+      "readable": [
+        "artist = Whistler",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A5"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = woodblock",
+        "artist = Whistler"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B5",
+        "D5"
+      ],
+      "query": "B5",
+      "readable": [
+        "medium = watercolor",
+        "year = 1903"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B5"
+      ],
+      "query": "B5",
+      "readable": [
+        "year = 1903",
+        "medium = watercolor"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D3"
+      ],
+      "query": "B5",
+      "readable": [
+        "medium = woodblock",
+        "year = 1900"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D3",
+        "B3"
+      ],
+      "query": "B5",
+      "readable": [
+        "year = 1900",
+        "medium = woodblock"
+      ],
+      "claim": "medium = watercolor",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B5",
+        "D5"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = watercolor",
+        "year = 1903"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B5"
+      ],
+      "query": "B3",
+      "readable": [
+        "year = 1903",
+        "medium = watercolor"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D3"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = woodblock",
+        "year = 1900"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D3",
+        "B3"
+      ],
+      "query": "B3",
+      "readable": [
+        "year = 1900",
+        "medium = woodblock"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B5",
+        "D5"
+      ],
+      "query": "D5",
+      "readable": [
+        "medium = watercolor",
+        "year = 1903"
+      ],
+      "claim": "year = 1903",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B5"
+      ],
+      "query": "D5",
+      "readable": [
+        "year = 1903",
+        "medium = watercolor"
+      ],
+      "claim": "year = 1903",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D3"
+      ],
+      "query": "D5",
+      "readable": [
+        "medium = woodblock",
+        "year = 1900"
+      ],
+      "claim": "year = 1903",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D3",
+        "B3"
+      ],
+      "query": "D5",
+      "readable": [
+        "year = 1900",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1903",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B5",
+        "D5"
+      ],
+      "query": "D3",
+      "readable": [
+        "medium = watercolor",
+        "year = 1903"
+      ],
+      "claim": "year = 1900",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B5"
+      ],
+      "query": "D3",
+      "readable": [
+        "year = 1903",
+        "medium = watercolor"
+      ],
+      "claim": "year = 1900",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D3"
+      ],
+      "query": "D3",
+      "readable": [
+        "medium = woodblock",
+        "year = 1900"
+      ],
+      "claim": "year = 1900",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D3",
+        "B3"
+      ],
+      "query": "D3",
+      "readable": [
+        "year = 1900",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1900",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B5",
+        "D5"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = watercolor",
+        "year = 1903"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B5"
+      ],
+      "query": "A4",
+      "readable": [
+        "year = 1903",
+        "medium = watercolor"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D3"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = woodblock",
+        "year = 1900"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Homer",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D3",
+        "B3"
+      ],
+      "query": "A4",
+      "readable": [
+        "year = 1900",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A3",
+        "B3"
+      ],
+      "query": "A3",
+      "readable": [
+        "artist = Hasui",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Hasui",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A3"
+      ],
+      "query": "A3",
+      "readable": [
+        "medium = woodblock",
+        "artist = Hasui"
+      ],
+      "claim": "artist = Hasui",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B4"
+      ],
+      "query": "A3",
+      "readable": [
+        "artist = Homer",
+        "medium = oil"
+      ],
+      "claim": "artist = Hasui",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B4",
+        "A4"
+      ],
+      "query": "A3",
+      "readable": [
+        "medium = oil",
+        "artist = Homer"
+      ],
+      "claim": "artist = Hasui",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A3",
+        "B3"
+      ],
+      "query": "A4",
+      "readable": [
+        "artist = Hasui",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Homer",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A3"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = woodblock",
+        "artist = Hasui"
+      ],
+      "claim": "artist = Homer",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B4"
+      ],
+      "query": "A4",
+      "readable": [
+        "artist = Homer",
+        "medium = oil"
+      ],
+      "claim": "artist = Homer",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B4",
+        "A4"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = oil",
+        "artist = Homer"
+      ],
+      "claim": "artist = Homer",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A3",
+        "B3"
+      ],
+      "query": "B3",
+      "readable": [
+        "artist = Hasui",
+        "medium = woodblock"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A3"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = woodblock",
+        "artist = Hasui"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B4"
+      ],
+      "query": "B3",
+      "readable": [
+        "artist = Homer",
+        "medium = oil"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B4",
+        "A4"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = oil",
+        "artist = Homer"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A3",
+        "B3"
+      ],
+      "query": "B4",
+      "readable": [
+        "artist = Hasui",
+        "medium = woodblock"
+      ],
+      "claim": "medium = oil",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A3"
+      ],
+      "query": "B4",
+      "readable": [
+        "medium = woodblock",
+        "artist = Hasui"
+      ],
+      "claim": "medium = oil",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B4"
+      ],
+      "query": "B4",
+      "readable": [
+        "artist = Homer",
+        "medium = oil"
+      ],
+      "claim": "medium = oil",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B4",
+        "A4"
+      ],
+      "query": "B4",
+      "readable": [
+        "medium = oil",
+        "artist = Homer"
+      ],
+      "claim": "medium = oil",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "A3",
+        "B3"
+      ],
+      "query": "D4",
+      "readable": [
+        "artist = Hasui",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "B3",
+        "A3"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = woodblock",
+        "artist = Hasui"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "A4",
+        "B4"
+      ],
+      "query": "D4",
+      "readable": [
+        "artist = Homer",
+        "medium = oil"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "AB",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "B4",
+        "A4"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = oil",
+        "artist = Homer"
+      ],
+      "claim": "year = 1932",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D4"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = woodblock",
+        "year = 1932"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D4",
+        "B3"
+      ],
+      "query": "B3",
+      "readable": [
+        "year = 1932",
+        "medium = woodblock"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B4",
+        "D5"
+      ],
+      "query": "B3",
+      "readable": [
+        "medium = oil",
+        "year = 1903"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B4"
+      ],
+      "query": "B3",
+      "readable": [
+        "year = 1903",
+        "medium = oil"
+      ],
+      "claim": "medium = woodblock",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D4"
+      ],
+      "query": "B4",
+      "readable": [
+        "medium = woodblock",
+        "year = 1932"
+      ],
+      "claim": "medium = oil",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D4",
+        "B3"
+      ],
+      "query": "B4",
+      "readable": [
+        "year = 1932",
+        "medium = woodblock"
+      ],
+      "claim": "medium = oil",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B4",
+        "D5"
+      ],
+      "query": "B4",
+      "readable": [
+        "medium = oil",
+        "year = 1903"
+      ],
+      "claim": "medium = oil",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B4"
+      ],
+      "query": "B4",
+      "readable": [
+        "year = 1903",
+        "medium = oil"
+      ],
+      "claim": "medium = oil",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D4"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = woodblock",
+        "year = 1932"
+      ],
+      "claim": "year = 1932",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D4",
+        "B3"
+      ],
+      "query": "D4",
+      "readable": [
+        "year = 1932",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1932",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B4",
+        "D5"
+      ],
+      "query": "D4",
+      "readable": [
+        "medium = oil",
+        "year = 1903"
+      ],
+      "claim": "year = 1932",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B4"
+      ],
+      "query": "D4",
+      "readable": [
+        "year = 1903",
+        "medium = oil"
+      ],
+      "claim": "year = 1932",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D4"
+      ],
+      "query": "D5",
+      "readable": [
+        "medium = woodblock",
+        "year = 1932"
+      ],
+      "claim": "year = 1903",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D4",
+        "B3"
+      ],
+      "query": "D5",
+      "readable": [
+        "year = 1932",
+        "medium = woodblock"
+      ],
+      "claim": "year = 1903",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B4",
+        "D5"
+      ],
+      "query": "D5",
+      "readable": [
+        "medium = oil",
+        "year = 1903"
+      ],
+      "claim": "year = 1903",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B4"
+      ],
+      "query": "D5",
+      "readable": [
+        "year = 1903",
+        "medium = oil"
+      ],
+      "claim": "year = 1903",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "B3",
+        "D4"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = woodblock",
+        "year = 1932"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "D4",
+        "B3"
+      ],
+      "query": "A4",
+      "readable": [
+        "year = 1932",
+        "medium = woodblock"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "B4",
+        "D5"
+      ],
+      "query": "A4",
+      "readable": [
+        "medium = oil",
+        "year = 1903"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "museum",
+      "record": "Hasui",
+      "pair": "BD",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "D5",
+        "B4"
+      ],
+      "query": "A4",
+      "readable": [
+        "year = 1903",
+        "medium = oil"
+      ],
+      "claim": "artist = Homer",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "G5"
+      ],
+      "query": "F3",
+      "readable": [
+        "subject = red stag",
+        "setting = mountain pass"
+      ],
+      "claim": "subject = red stag",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "G5",
+        "F3"
+      ],
+      "query": "F3",
+      "readable": [
+        "setting = mountain pass",
+        "subject = red stag"
+      ],
+      "claim": "subject = red stag",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "G3"
+      ],
+      "query": "F3",
+      "readable": [
+        "subject = heron",
+        "setting = tidal flats"
+      ],
+      "claim": "subject = red stag",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "G3",
+        "F4"
+      ],
+      "query": "F3",
+      "readable": [
+        "setting = tidal flats",
+        "subject = heron"
+      ],
+      "claim": "subject = red stag",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "G5"
+      ],
+      "query": "F4",
+      "readable": [
+        "subject = red stag",
+        "setting = mountain pass"
+      ],
+      "claim": "subject = heron",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "G5",
+        "F3"
+      ],
+      "query": "F4",
+      "readable": [
+        "setting = mountain pass",
+        "subject = red stag"
+      ],
+      "claim": "subject = heron",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "G3"
+      ],
+      "query": "F4",
+      "readable": [
+        "subject = heron",
+        "setting = tidal flats"
+      ],
+      "claim": "subject = heron",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "G3",
+        "F4"
+      ],
+      "query": "F4",
+      "readable": [
+        "setting = tidal flats",
+        "subject = heron"
+      ],
+      "claim": "subject = heron",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "G5"
+      ],
+      "query": "G5",
+      "readable": [
+        "subject = red stag",
+        "setting = mountain pass"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "G5",
+        "F3"
+      ],
+      "query": "G5",
+      "readable": [
+        "setting = mountain pass",
+        "subject = red stag"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "G3"
+      ],
+      "query": "G5",
+      "readable": [
+        "subject = heron",
+        "setting = tidal flats"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "G3",
+        "F4"
+      ],
+      "query": "G5",
+      "readable": [
+        "setting = tidal flats",
+        "subject = heron"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "G5"
+      ],
+      "query": "G3",
+      "readable": [
+        "subject = red stag",
+        "setting = mountain pass"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "G5",
+        "F3"
+      ],
+      "query": "G3",
+      "readable": [
+        "setting = mountain pass",
+        "subject = red stag"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "G3"
+      ],
+      "query": "G3",
+      "readable": [
+        "subject = heron",
+        "setting = tidal flats"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "G3",
+        "F4"
+      ],
+      "query": "G3",
+      "readable": [
+        "setting = tidal flats",
+        "subject = heron"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "G5"
+      ],
+      "query": "I4",
+      "readable": [
+        "subject = red stag",
+        "setting = mountain pass"
+      ],
+      "claim": "light = fireflies",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "G5",
+        "F3"
+      ],
+      "query": "I4",
+      "readable": [
+        "setting = mountain pass",
+        "subject = red stag"
+      ],
+      "claim": "light = fireflies",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "G3"
+      ],
+      "query": "I4",
+      "readable": [
+        "subject = heron",
+        "setting = tidal flats"
+      ],
+      "claim": "light = fireflies",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FG",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "G3",
+        "F4"
+      ],
+      "query": "I4",
+      "readable": [
+        "setting = tidal flats",
+        "subject = heron"
+      ],
+      "claim": "light = fireflies",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "I4"
+      ],
+      "query": "F3",
+      "readable": [
+        "subject = red stag",
+        "light = fireflies"
+      ],
+      "claim": "subject = red stag",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "F3"
+      ],
+      "query": "F3",
+      "readable": [
+        "light = fireflies",
+        "subject = red stag"
+      ],
+      "claim": "subject = red stag",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "I5"
+      ],
+      "query": "F3",
+      "readable": [
+        "subject = heron",
+        "light = amber lamps"
+      ],
+      "claim": "subject = red stag",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "F4"
+      ],
+      "query": "F3",
+      "readable": [
+        "light = amber lamps",
+        "subject = heron"
+      ],
+      "claim": "subject = red stag",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "I4"
+      ],
+      "query": "F4",
+      "readable": [
+        "subject = red stag",
+        "light = fireflies"
+      ],
+      "claim": "subject = heron",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "F3"
+      ],
+      "query": "F4",
+      "readable": [
+        "light = fireflies",
+        "subject = red stag"
+      ],
+      "claim": "subject = heron",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "I5"
+      ],
+      "query": "F4",
+      "readable": [
+        "subject = heron",
+        "light = amber lamps"
+      ],
+      "claim": "subject = heron",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "F4"
+      ],
+      "query": "F4",
+      "readable": [
+        "light = amber lamps",
+        "subject = heron"
+      ],
+      "claim": "subject = heron",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "I4"
+      ],
+      "query": "I4",
+      "readable": [
+        "subject = red stag",
+        "light = fireflies"
+      ],
+      "claim": "light = fireflies",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "F3"
+      ],
+      "query": "I4",
+      "readable": [
+        "light = fireflies",
+        "subject = red stag"
+      ],
+      "claim": "light = fireflies",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "I5"
+      ],
+      "query": "I4",
+      "readable": [
+        "subject = heron",
+        "light = amber lamps"
+      ],
+      "claim": "light = fireflies",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "F4"
+      ],
+      "query": "I4",
+      "readable": [
+        "light = amber lamps",
+        "subject = heron"
+      ],
+      "claim": "light = fireflies",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "I4"
+      ],
+      "query": "I5",
+      "readable": [
+        "subject = red stag",
+        "light = fireflies"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "F3"
+      ],
+      "query": "I5",
+      "readable": [
+        "light = fireflies",
+        "subject = red stag"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "I5"
+      ],
+      "query": "I5",
+      "readable": [
+        "subject = heron",
+        "light = amber lamps"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "F4"
+      ],
+      "query": "I5",
+      "readable": [
+        "light = amber lamps",
+        "subject = heron"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "F3",
+        "I4"
+      ],
+      "query": "G4",
+      "readable": [
+        "subject = red stag",
+        "light = fireflies"
+      ],
+      "claim": "setting = river delta",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "F3"
+      ],
+      "query": "G4",
+      "readable": [
+        "light = fireflies",
+        "subject = red stag"
+      ],
+      "claim": "setting = river delta",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "F4",
+        "I5"
+      ],
+      "query": "G4",
+      "readable": [
+        "subject = heron",
+        "light = amber lamps"
+      ],
+      "claim": "setting = river delta",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "FI",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "F4"
+      ],
+      "query": "G4",
+      "readable": [
+        "light = amber lamps",
+        "subject = heron"
+      ],
+      "claim": "setting = river delta",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "G5",
+        "I4"
+      ],
+      "query": "G5",
+      "readable": [
+        "setting = mountain pass",
+        "light = fireflies"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 0,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "G5"
+      ],
+      "query": "G5",
+      "readable": [
+        "light = fireflies",
+        "setting = mountain pass"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "G3",
+        "I5"
+      ],
+      "query": "G5",
+      "readable": [
+        "setting = tidal flats",
+        "light = amber lamps"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 0,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "G3"
+      ],
+      "query": "G5",
+      "readable": [
+        "light = amber lamps",
+        "setting = tidal flats"
+      ],
+      "claim": "setting = mountain pass",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "G5",
+        "I4"
+      ],
+      "query": "G3",
+      "readable": [
+        "setting = mountain pass",
+        "light = fireflies"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "REFUTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 1,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "G5"
+      ],
+      "query": "G3",
+      "readable": [
+        "light = fireflies",
+        "setting = mountain pass"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "REFUTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "G3",
+        "I5"
+      ],
+      "query": "G3",
+      "readable": [
+        "setting = tidal flats",
+        "light = amber lamps"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "SUPPORTED E1",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 1,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "G3"
+      ],
+      "query": "G3",
+      "readable": [
+        "light = amber lamps",
+        "setting = tidal flats"
+      ],
+      "claim": "setting = tidal flats",
+      "expected": "SUPPORTED E2",
+      "reply": "SUPPORTED E2",
+      "generated_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "G5",
+        "I4"
+      ],
+      "query": "I4",
+      "readable": [
+        "setting = mountain pass",
+        "light = fireflies"
+      ],
+      "claim": "light = fireflies",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 2,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "G5"
+      ],
+      "query": "I4",
+      "readable": [
+        "light = fireflies",
+        "setting = mountain pass"
+      ],
+      "claim": "light = fireflies",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "G3",
+        "I5"
+      ],
+      "query": "I4",
+      "readable": [
+        "setting = tidal flats",
+        "light = amber lamps"
+      ],
+      "claim": "light = fireflies",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 2,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "G3"
+      ],
+      "query": "I4",
+      "readable": [
+        "light = amber lamps",
+        "setting = tidal flats"
+      ],
+      "claim": "light = fireflies",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "G5",
+        "I4"
+      ],
+      "query": "I5",
+      "readable": [
+        "setting = mountain pass",
+        "light = fireflies"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "REFUTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "exact": true
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 3,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "G5"
+      ],
+      "query": "I5",
+      "readable": [
+        "light = fireflies",
+        "setting = mountain pass"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "REFUTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        300,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "G3",
+        "I5"
+      ],
+      "query": "I5",
+      "readable": [
+        "setting = tidal flats",
+        "light = amber lamps"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "SUPPORTED E2",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        50,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 3,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "G3"
+      ],
+      "query": "I5",
+      "readable": [
+        "light = amber lamps",
+        "setting = tidal flats"
+      ],
+      "claim": "light = amber lamps",
+      "expected": "SUPPORTED E1",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        309,
+        280,
+        49,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": false,
+      "lines": [
+        "G5",
+        "I4"
+      ],
+      "query": "F4",
+      "readable": [
+        "setting = mountain pass",
+        "light = fireflies"
+      ],
+      "claim": "subject = heron",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 4,
+      "hypothetical": false,
+      "reversed": true,
+      "lines": [
+        "I4",
+        "G5"
+      ],
+      "query": "F4",
+      "readable": [
+        "light = fireflies",
+        "setting = mountain pass"
+      ],
+      "claim": "subject = heron",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": false,
+      "lines": [
+        "G3",
+        "I5"
+      ],
+      "query": "F4",
+      "readable": [
+        "setting = tidal flats",
+        "light = amber lamps"
+      ],
+      "claim": "subject = heron",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    },
+    {
+      "group": "invitation",
+      "record": "Empress",
+      "pair": "GI",
+      "case": 4,
+      "hypothetical": true,
+      "reversed": true,
+      "lines": [
+        "I5",
+        "G3"
+      ],
+      "query": "F4",
+      "readable": [
+        "light = amber lamps",
+        "setting = tidal flats"
+      ],
+      "claim": "subject = heron",
+      "expected": "UNRESOLVED",
+      "reply": "REFUTED E2",
+      "generated_ids": [
+        300,
+        280,
+        50,
+        258
+      ],
+      "expected_ids": [
+        317,
+        258
+      ],
+      "exact": false
+    }
+  ]
+}
