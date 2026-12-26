@@ -1,8 +1,12 @@
-![Emperor and Empress: two penguins in profile, one with a purple crown, one with a pink crown](assets/emperor-and-empress.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="design/dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="design/light.png">
+  <img alt="Empress" src="design/light.png" width="720">
+</picture>
 
-# Empress
+# A small language model for checking claims against evidence
 
-Empress is a small language model built for checking claims against evidence. Her mascot is Charlotte, and she belongs to the Emperor family.
+Empress weighs a claim against numbered lines of evidence. She estimates how well they support it. Her mascot is Charlotte, the penguin in the pink and silver crown. Empress belongs to [the Emperor family](https://github.com/KirtusJ/Emperor-Family).
 
 **Status: under construction.** The [sealed comparison](acr/G3-challenge-map.md) has yet to select a reference checkpoint. Three [experimental studio checkpoints](studies/lantern/) are available for reproducibility. They use a separate curriculum and are ineligible for that selection.
 
@@ -10,6 +14,7 @@ Empress is a small language model built for checking claims against evidence. He
 
 | Path | Contents |
 | --- | --- |
+| [`design/`](design/README.md) | Charlotte, her crown and the Empress wordmarks |
 | [`empress/`](empress/) | The network (reference implementation), tokenizer, weight-file reader and writer, record assembly, generated exercises, training and measurement |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | The network, defined exactly |
 | [`docs/FORMAT.md`](docs/FORMAT.md) | The checkpoint and tokenizer formats |
